@@ -1,3 +1,5 @@
+[Chinese Version](https://github.com/bony1688/OxSniffer/wiki/Privacy_zh)
+
 Welcome to use the products and services we offer. We consistently prioritize user privacy and data security. We aim to clearly and comprehensively describe how we collect, use, and share information stored by users. If you have any questions, comments, or suggestions regarding this policy, you may contact us through the contact information provided in this privacy policy.
 
 # Privacy Policy
@@ -55,3 +57,5 @@ As our business develops, our privacy policy may change. For any significant cha
 
 ## 9. How to Contact Us
 If you have any questions, opinions, or complaints about this privacy policy, please feel free to contact us via email at d1bug1688@gmail.com. Generally, we will respond to your email within 15 days.
+
+[Chinese Version](https://github.com/bony1688/OxSniffer/wiki/Privacy_zh)
