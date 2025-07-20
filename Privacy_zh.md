@@ -1,3 +1,5 @@
+[English Version](https://github.com/bony1688/OxSniffer/wiki/Privacy)
+
 欢迎使用我们推出的产品与服务。我们一贯重视用户的个人隐私和数据安全。我们希望以通俗、清晰的语言向用户描述我们如何收集、使用、分享用户存储的相关信息。如果您对本政策内容有任何疑问、意见或建议，您可以通过本隐私政策提供的联系方式与我们联系。
 
 # 隐私政策
@@ -48,3 +50,5 @@ Cookie、浏览记录、广告点击行为；
 
 ## 九、如何联系我们
 如果您对本隐私政策有任何疑问、意见或者投诉。请随时通过以下邮件联系我们：d1bug1688@gmail.com。一般情况下，我们会在15天内对您的邮件做出回复。
+
+[English Version](https://github.com/bony1688/OxSniffer/wiki/Privacy)
